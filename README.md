@@ -7,7 +7,7 @@
 
 ## Project Details
 - Language: C++
-- GUI Library:Qt 6.12.1 (Qt Widgets)
+- GUI Library: Raylib
 - Grid Size: 24 x 24
 - Total Cells: 576
 - Colors: 10
