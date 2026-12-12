@@ -1,13 +1,13 @@
 # Pixel Art Gallery Card
 
 ## Student Details
-- Name: Haris Akhtar
+- Name:Muhammad Haris Akhtar
 - Registration Number: 260201059
 - Section: CS-07-B
 
 ## Project Details
 - Language: C++
-- GUI Library: Raylib
+- GUI Library: Qt
 - Grid Size: 24 x 24
 - Total Cells: 576
 - Colors: 10
